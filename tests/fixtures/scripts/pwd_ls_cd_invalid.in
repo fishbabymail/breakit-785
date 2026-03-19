@@ -1,0 +1,8 @@
+pwd
+ls
+cd /personal
+pwd
+cd ..
+pwd
+unknown
+exit

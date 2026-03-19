@@ -1,0 +1,10 @@
+Logged in as admin
+Available commands: cd pwd ls cat share mkdir mkfile adduser exit
+/
+d -> .
+d -> ..
+d -> personal
+d -> shared
+/personal
+/
+Invalid Command

@@ -1,0 +1,4 @@
+cat missing.txt
+mkdir docs
+mkfile note hello
+exit
